@@ -3,7 +3,7 @@ This is a test...
 
 ***
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/The_Logo_of_National_Tsing_Hua_University.svg/2000px-The_Logo_of_National_Tsing_Hua_University.svg.png)
+![](http://pic.pimg.tw/snowleo1982/49f477c7e8ebd.jpg)
 
 ***
 
