@@ -5,6 +5,12 @@
 
 ### Introduce Ubuntu, a Linux OS
 * **Introduction**  
-content
+... contents ...
 * **How or why we use it in the lab ?**  
-content 
+... contents ...
+
+### Introduce GCC toolchain
+* **Introduction**  
+... contents ...
+* **How or why we use it in the lab ?**  
+... contents ...
