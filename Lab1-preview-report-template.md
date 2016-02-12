@@ -1,4 +1,4 @@
-Usage : Copy the codeblock below and type your content in "... contents ..."  
+Usage : Copy the codeblock below and type your content in "contents"  
 
     # Lab1 預報 
     ### 題目
@@ -7,15 +7,15 @@ Usage : Copy the codeblock below and type your content in "... contents ..."
     
     ### Introduce Ubuntu, a Linux OS
     * **Introduction**  
-    ... contents ...
+     contents 
     * **How or why we use it in the lab ?**  
-    ... contents ...
+     contents 
     
     ### Introduce GCC toolchain
     * **Introduction**  
-    ... contents ...
+     contents 
     * **How or why we use it in the lab ?**  
-    ... contents ...  
+     contents   
 
 Preview :
 # Lab1 預報
@@ -25,12 +25,12 @@ Preview :
 
 ### Introduce Ubuntu, a Linux OS
 * **Introduction**  
-... contents ...
+ contents 
 * **How or why we use it in the lab ?**  
-... contents ...
+ contents 
 
 ### Introduce GCC toolchain
 * **Introduction**  
-... contents ...
+ contents 
 * **How or why we use it in the lab ?**  
-... contents ...
+ contents 
